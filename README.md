@@ -377,3 +377,7 @@ For any images or diagrams referenced in debugging:
 
 1. For any queries or issues, please email me at "hezhihong98@gmail.com"
 
+
+### Local frontend
+
+Use Node.js 20.19+ (20.x) or 22.12+ and run `npm ci`, then `npm start`. The development server uses port 3000. `npm run build` creates the static site in `build/`. The existing AWS Lambda source is unchanged.
